@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+celery
+redis
+python-multipart
+python-dotenv
+pydantic
+yt-dlp
+ffmpeg-python
+basic-pitch
+pretty-midi
+setuptools<81

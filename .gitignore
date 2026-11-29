@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Runtime data (uploads, job outputs)
+data/*
+!data/.gitkeep
+queue/**
+!queue/
+!queue/**/
+!queue/**/.gitkeep
+exports/**
+!exports/
+!exports/.gitkeep
+.work/**
+!.work/
+!.work/.gitkeep
+
+# Local media inputs
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.wav
+
+# Logs
+*.log

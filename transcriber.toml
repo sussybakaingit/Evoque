@@ -1,0 +1,23 @@
+[paths]
+exports = "exports"
+work = ".work"
+
+[queue]
+inbox = "queue/inbox"
+processing = "queue/processing"
+done = "queue/done"
+failed = "queue/failed"
+
+[worker]
+model = "Piano"
+command = [
+  "scripts/linux_omnizart_worker.sh",
+  "--input",
+  "{input_video}",
+  "--output",
+  "{output_midi}",
+  "--work-dir",
+  "{work_dir}",
+  "--model",
+  "{model}",
+]
