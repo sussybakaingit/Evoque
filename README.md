@@ -1,4 +1,4 @@
-# Reelkeys
+# Evoque
 
 Turn piano clips from TikTok, Reels, YouTube, or local files into a Synthesia-style falling-notes tutorial — running entirely on your machine.
 
